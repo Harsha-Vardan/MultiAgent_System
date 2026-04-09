@@ -1,0 +1,11 @@
+from fastapi import APIRouter
+from . import auth, courses, assignments, quizzes, analytics, planner
+
+api_router = APIRouter()
+api_router.include_router(auth.router, prefix="/auth", tags=["auth"])
+api_router.include_router(courses.router, prefix="/courses", tags=["courses"])
+api_router.include_router(assignments.router, prefix="/assignments", tags=["assignments"])
+api_router.include_router(quizzes.router, prefix="/quizzes", tags=["quizzes"])
+api_router.include_router(analytics.router, prefix="/analytics", tags=["analytics"])
+api_router.include_router(planner.router, prefix="/planner", tags=["planner"])
+
