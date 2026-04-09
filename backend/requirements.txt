@@ -11,3 +11,4 @@ passlib[bcrypt]
 pymongo<4.12
 langchain
 langchain-google-genai
+reportlab
