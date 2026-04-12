@@ -41,6 +41,17 @@ This project is an AI-powered smart classroom platform with a FastAPI backend, N
 
 ## Prerequisites
 
+- Copy the `.env` file for backend configuration:
+  1. Go to the `backend` folder.
+  2. Create a `.env` file if it does not exist.
+  3. Add the following variables (example):
+     ```env
+     MONGO_URL=mongodb://localhost:27017
+     GOOGLE_API_KEY=your_google_genai_api_key
+     GOOGLE_API_KEYS=your_google_genai_api_keys_comma_separated
+     ```
+  4. Replace the example values with your actual credentials.
+
 - Python 3.8+
 - Node.js (v18+ recommended)
 - npm
