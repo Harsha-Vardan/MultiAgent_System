@@ -8,6 +8,8 @@ This project is an AI-powered smart classroom platform with a FastAPI backend, N
 
 ## Features
 
+### Core Features
+
 - **AI Student Chatbot:** Students can interact with an AI-powered chatbot for instant help and guidance.
 - **Personalized Learning Plans:** The system creates study plans tailored to each student’s current level and progress.
 - **Automated Quiz Generation:** Teachers can generate quizzes automatically, customized to the course and student needs.
@@ -17,8 +19,21 @@ This project is an AI-powered smart classroom platform with a FastAPI backend, N
 - **Progress Tracking:**
   - Teachers can track the progress of all students, as well as view detailed progress for each individual student.
   - Teachers can identify students who are progressing slowly and provide additional support.
-  - Teachers can download daily or weekly progress reports for their classes.
+  - Teachers can download daily or weekly progress reports for their classes (PDF export).
   - Students can track their own progress and see their strengths and areas for improvement.
+
+### Technical & Advanced Features
+
+- **Multi-Agent Architecture:** Modular agents for planning, analytics, grading, quizzes, and chatbots.
+- **LangChain & Google GenAI Integration:** Advanced AI capabilities for code understanding, grading, and content generation.
+- **Automated Code Grading:** Code assignments are checked using test cases for instant feedback.
+- **Analytics Dashboard:** Teachers get visual analytics to monitor class and individual student performance.
+- **Modern UI:** Built with Next.js, React, Tailwind CSS, and Framer Motion for a responsive and interactive experience.
+- **Secure Authentication:** User authentication and role-based access for students and teachers.
+- **PDF Report Generation:** Teachers can export student progress and analytics as downloadable PDF reports.
+- **Scalable Database:** Uses MongoDB with Beanie ODM for efficient data management.
+
+---
 
 ---
 
