@@ -6,6 +6,24 @@ This project is an AI-powered smart classroom platform with a FastAPI backend, N
 
 ---
 
+## Features
+
+- **AI Student Chatbot:** Students can interact with an AI-powered chatbot for instant help and guidance.
+- **Personalized Learning Plans:** The system creates study plans tailored to each student’s current level and progress.
+- **Automated Quiz Generation:** Teachers can generate quizzes automatically, customized to the course and student needs.
+- **Assignments:**
+  - Theory-based assignments for conceptual understanding.
+  - Code-based assignments that are automatically graded using test cases.
+- **Progress Tracking:**
+  - Teachers can track the progress of all students, as well as view detailed progress for each individual student.
+  - Teachers can identify students who are progressing slowly and provide additional support.
+  - Teachers can download daily or weekly progress reports for their classes.
+  - Students can track their own progress and see their strengths and areas for improvement.
+
+---
+
+---
+
 ## Prerequisites
 
 - Python 3.8+
